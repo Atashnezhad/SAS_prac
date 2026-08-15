@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_practice5_ttest",
+  "source_file": "Codes/practice_5.sas",
+  "source_blob_sha": "000010d97056fe7d9210851c1244be3905c65a11",
+  "source_commit": "c854603c347d883d48b9bd6a418a0e060c9ced45",
+  "notes": "Unmodified. Uses sashelp.class (ships with Jenner), computes a derived variable (agem), runs PROC MEANS with CLM/T/PRT and PROC TTEST against H0=12; fully self-contained, no substitution needed."
+}

@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-15T06:10:00Z",
+  "_captured_run_id": "r_96ed50651a2a4646ba25d20b2b4a0824",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: DATA faradars_1",
+    "NOTE: Processing inline DATALINES (3 lines)",
+    "NOTE: Read 3 rows from DATALINES.",
+    "NOTE: Wrote faradars_1 (3 rows, 3 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

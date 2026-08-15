@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_practice1_print",
+  "source_file": "Codes/practice_1.sas",
+  "source_blob_sha": "e612031ba4545fef551ff5618a3ee748728e8cca",
+  "source_commit": "c854603c347d883d48b9bd6a418a0e060c9ced45",
+  "notes": "Unmodified. DATA step with inline datalines (sex/age/height) plus PROC PRINT; fully self-contained, no substitution needed."
+}

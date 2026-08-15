@@ -1,0 +1,62 @@
+                                                  The MEANS Procedure
+
+                                         Analysis Variable : Age Age in years
+
+                                                N      CL for Mean      CL for Mean
+                                    Gender    Obs        Lower 95%        Upper 95%
+                                    -----------------------------------------------
+                                    F           9       11.7059214       13.8496342
+                                    M          10       12.3689214       14.6310786
+                                    -----------------------------------------------
+
+
+  Obs     Name  Sex  Age  Height  Weight  agem
+-----  -------  ---  ---  ------  ------  ----
+    1  Amir     M     13    61.2      95     0
+    2  Bethany  F     14    63.8     105     1
+    3  Carlos   M     12    58.5      88    -1
+    4  Diana    F     11      53    62.5    -2
+    5  Ethan    M     15      68     130     2
+    6  Fiona    F     13    60.5      92     0
+    7  George   M     14    65.5     115     1
+    8  Hannah   F     12      57      78    -1
+    9  Ivan     M     11    55.8      72    -2
+   10  Julia    F     15      64     108     2
+   11  Kevin    M     16    70.5     145     3
+   12  Lily     F     14      62    97.5     1
+   13  Marco    M     12    59.3      85    -1
+   14  Nadia    F     13    61.8      93     0
+   15  Oscar    M     15    67.2     128     2
+   16  Priya    F     12    55.5      75    -1
+   17  Quinn    M     13      63     100     0
+   18  Rosa     F     11    52.5      58    -2
+   19  Samuel   M     14      66     120     1
+
+                                                  The MEANS Procedure
+
+                                               Analysis Variable : agem
+
+                                 N      CL for Mean      CL for Mean
+                     Gender    Obs        Lower 95%        Upper 95%         t Value       Pr > |t|
+                     ------------------------------------------------------------------------------
+                     F           9       -1.2940786        0.8496342      -0.4780914      0.6453763
+                     M          10       -0.6310786        1.6310786       1.0000000      0.3434364
+                     ------------------------------------------------------------------------------
+
+                   The TTEST Procedure                    
+                 Variable:  Age in years                  
+
+       N      Mean   Std Dev   Std Err   Minimum   Maximum
+--------  --------  --------  --------  --------  --------
+      19   13.1579    1.5005    0.3442   11.0000   16.0000
+
+Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+-------------  --------  -------------  ----------------  --------  ----------------
+      12.4347   13.1579        13.8811            1.1338    1.5005            2.2190
+
+      H0: Mean = 12.0       
+
+      DF   t Value  Pr > |t|
+--------  --------  --------
+      18      3.36    0.0035
+

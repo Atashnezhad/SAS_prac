@@ -1,0 +1,61 @@
+               The LOGISTIC Procedure                
+                  Model Information                  
+
+Data Set                   WORK.CLASS                
+Response Variable          Sex               Gender  
+Number of Response Levels  2                         
+Model                      binary logit              
+Optimization Technique     Fisher's scoring          
+
+Number of Observations Read        19
+Number of Observations Used        19
+
+            Response Profile            
+     Probability modeled is Sex='F'     
+
+Ordered Value  Sex       Total Frequency
+-------------  --------  ---------------
+            1  F                       9
+            2  M                      10
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC          13.383
+-2 Log L      5.383
+SC           17.161
+
+                 Analysis of Maximum Likelihood Estimates                 
+
+Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------------  ---------------  ----------
+Intercept         1  -36.7572         44.6326           0.6782      0.4102
+Age               1    6.3486          3.0892           4.2235      0.0399
+Height            1   -0.0918          1.0282           0.0080      0.9288
+Weight            1   -0.4218          0.2727           2.3925      0.1219
+
+                Odds Ratio Estimates                
+
+                          95% Wald Confidence Limits
+Effect    Point Estimate                            
+--------  --------------  ------------  ------------
+Age              571.690         1.342      >999.999
+Height             0.912         0.122         6.844
+Weight             0.656         0.384         1.119
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant     100.0  Somers' D     1.000
+Percent Discordant       0.0  Gamma         1.000
+Percent Tied             0.0  Tau-a         0.526
+Pairs                     90  c             1.000
+
