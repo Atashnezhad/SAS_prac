@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_practice8_logistic",
+  "source_file": "Codes/practice_8_lg_reg.sas",
+  "source_blob_sha": "0ca45cdb406b0ea7a25e767a90db48990436e7ca",
+  "source_commit": "c854603c347d883d48b9bd6a418a0e060c9ced45",
+  "notes": "Unmodified. Uses sashelp.class, PROC LOGISTIC modeling sex on age/height/weight with ODS graphics; fully self-contained, no substitution needed."
+}

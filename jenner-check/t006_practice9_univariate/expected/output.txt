@@ -1,0 +1,256 @@
+                                                    print the table
+
+
+  Obs     Name  Sex  Age  Height  Weight  diff
+-----  -------  ---  ---  ------  ------  ----
+    1  Amir     M     13    61.2      95   1.2
+    2  Bethany  F     14    63.8     105   3.8
+    3  Carlos   M     12    58.5      88  -1.5
+    4  Diana    F     11      53    62.5    -7
+    5  Ethan    M     15      68     130     8
+    6  Fiona    F     13    60.5      92   0.5
+    7  George   M     14    65.5     115   5.5
+    8  Hannah   F     12      57      78    -3
+    9  Ivan     M     11    55.8      72  -4.2
+   10  Julia    F     15      64     108     4
+   11  Kevin    M     16    70.5     145  10.5
+   12  Lily     F     14      62    97.5     2
+   13  Marco    M     12    59.3      85  -0.7
+   14  Nadia    F     13    61.8      93   1.8
+   15  Oscar    M     15    67.2     128   7.2
+   16  Priya    F     12    55.5      75  -4.5
+   17  Quinn    M     13      63     100     3
+   18  Rosa     F     11    52.5      58  -7.5
+   19  Samuel   M     14      66     120     6
+
+                                                 print uni-var results
+
+                                                The UNIVARIATE Procedure
+                                             Variable:  Age  (Age in years)
+
+                                                        Moments
+
+N                                 19    Sum Weights                       19
+Mean                       13.157895    Sum Observations          250.000000
+Std Deviation               1.500487    Variance                    2.251462
+Skewness                    0.142047    Kurtosis                   -0.908670
+Uncorrected SS           3330.000000    Corrected SS               40.526316
+Coeff Variation            11.403703    Std Error Mean              0.344235
+
+         Basic Statistical Measures         
+
+Location             Variability            
+--------  ---------  -------------  --------
+Mean      13.157895  Std Deviation  1.500487
+Median    13.000000  Variance       2.251462
+Mode      12.000000  Range          5.000000
+
+     NOTE: The mode displayed is the smallest of 3 modes with a count of 4.
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      11.000000
+1%          11.000000
+5%          11.000000
+10%         11.000000
+25% Q1      12.000000
+50% Median  13.000000
+75% Q3      14.000000
+90%         15.000000
+95%         16.000000
+99%         16.000000
+100% Max    16.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+11.000000         4  14.000000        19
+11.000000         9  15.000000         5
+11.000000        18  15.000000        10
+12.000000         3  15.000000        15
+12.000000         8  16.000000        11
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  38.22354    Pr > |t|    <.0001
+                                    Sign           M       9.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        95    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                         Variable:  Height  (Height in inches)
+
+                                                        Moments
+
+N                                 19    Sum Weights                       19
+Mean                       61.321053    Sum Observations         1165.100000
+Std Deviation               5.068594    Variance                   25.690643
+Skewness                   -0.119445    Kurtosis                   -0.690090
+Uncorrected SS          71907.590000    Corrected SS              462.431579
+Coeff Variation             8.265667    Std Error Mean              1.162815
+
+         Basic Statistical Measures          
+
+Location             Variability             
+--------  ---------  -------------  ---------
+Mean      61.321053  Std Deviation   5.068594
+Median    61.800000  Variance       25.690643
+Mode              .  Range          18.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      52.500000
+1%          52.500000
+5%          52.500000
+10%         53.000000
+25% Q1      57.000000
+50% Median  61.800000
+75% Q3      65.500000
+90%         68.000000
+95%         70.500000
+99%         70.500000
+100% Max    70.500000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+52.500000        18  65.500000         7
+53.000000         4  66.000000        19
+55.500000        16  67.200000        15
+55.800000         9  68.000000         5
+57.000000         8  70.500000        11
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t    52.735    Pr > |t|    <.0001
+                                    Sign           M       9.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        95    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                         Variable:  Weight  (Weight in pounds)
+
+                                                        Moments
+
+N                                 19    Sum Weights                       19
+Mean                       97.210526    Sum Observations         1847.000000
+Std Deviation              23.394750    Variance                  547.314327
+Skewness                    0.260882    Kurtosis                   -0.389933
+Uncorrected SS         189399.500000    Corrected SS             9851.657895
+Coeff Variation            24.066067    Std Error Mean              5.367124
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      97.210526  Std Deviation   23.394750
+Median    95.000000  Variance       547.314327
+Mode              .  Range           87.000000
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min       58.000000
+1%           58.000000
+5%           58.000000
+10%          62.500000
+25% Q1       78.000000
+50% Median   95.000000
+75% Q3      115.000000
+90%         130.000000
+95%         145.000000
+99%         145.000000
+100% Max    145.000000
+
+          Extreme Observations           
+
+      Lowest               Highest
+    Value       Obs       Value       Obs
+---------  --------  ----------  --------
+58.000000        18  115.000000         7
+62.500000         4  120.000000        19
+72.000000         9  128.000000        15
+75.000000        16  130.000000         5
+78.000000         8  145.000000        11
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  18.11222    Pr > |t|    <.0001
+                                    Sign           M       9.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        95    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  diff
+
+                                                        Moments
+
+N                                 19    Sum Weights                       19
+Mean                        1.321053    Sum Observations           25.100000
+Std Deviation               5.068594    Variance                   25.690643
+Skewness                   -0.119445    Kurtosis                   -0.690090
+Uncorrected SS            495.590000    Corrected SS              462.431579
+Coeff Variation           383.678416    Std Error Mean              1.162815
+
+         Basic Statistical Measures         
+
+Location            Variability             
+--------  --------  -------------  ---------
+Mean      1.321053  Std Deviation   5.068594
+Median    1.800000  Variance       25.690643
+Mode             .  Range          18.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      -7.500000
+1%          -7.500000
+5%          -7.500000
+10%         -7.000000
+25% Q1      -3.000000
+50% Median   1.800000
+75% Q3       5.500000
+90%          8.000000
+95%         10.500000
+99%         10.500000
+100% Max    10.500000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+-7.500000        18   5.500000         7
+-7.000000         4   6.000000        19
+-4.500000        16   7.200000        15
+-4.200000         9   8.000000         5
+-3.000000         8  10.500000        11
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  1.136081    Pr > |t|    0.2708
+                                    Sign           M       2.5    Pr >= |M|   0.3593
+                                    Signed Rank    S      26.5    Pr >= |S|   0.2981
+

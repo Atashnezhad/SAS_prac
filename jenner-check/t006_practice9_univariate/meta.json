@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_practice9_univariate",
+  "source_file": "Codes/practice_9.sas",
+  "source_blob_sha": "bc4ff1fffa83cdb1e7457e721c1e5fe8042464cf",
+  "source_commit": "c854603c347d883d48b9bd6a418a0e060c9ced45",
+  "notes": "Unmodified. Uses sashelp.class, derives a height-diff variable, PROC PRINT + PROC UNIVARIATE; fully self-contained, no substitution needed."
+}

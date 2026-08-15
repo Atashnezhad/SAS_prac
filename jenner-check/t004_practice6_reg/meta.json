@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_practice6_reg",
+  "source_file": "Codes/practice_6.sas",
+  "source_blob_sha": "b313899eda839d3b9ea7cac3784536697bce435a",
+  "source_commit": "c854603c347d883d48b9bd6a418a0e060c9ced45",
+  "notes": "Unmodified. Uses sashelp.class, PROC REG modeling age on height and weight; fully self-contained, no substitution needed."
+}
